@@ -1,0 +1,5 @@
+streamlit
+google-adk
+google-generativeai
+google-cloud-bigquery
+pandas
